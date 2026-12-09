@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title' => 'Books',
+    'add' => 'Add Book',
+    'edit' => 'Edit Book',
+    'search' => 'Search title, author, or publisher...',
+    'all_categories' => 'All categories',
+    'select_category' => 'Select category...',
+    'book_title' => 'Title',
+    'author' => 'Author',
+    'publisher' => 'Publisher',
+    'category' => 'Category',
+    'year' => 'Publication Year',
+    'status' => 'Status',
+    'stock' => 'Stock',
+    'available' => 'Available',
+    'unavailable' => 'Unavailable',
+    'empty' => 'No books found.',
+    'save' => 'Save',
+    'delete' => 'Delete',
+    'cancel' => 'Cancel',
+    'delete_title' => 'Delete book?',
+    'delete_confirmation' => 'This action cannot be undone.',
+    'saved' => 'Book successfully saved.',
+    'deleted' => 'Book successfully deleted.',
+    'cannot_delete' => 'This book cannot be deleted because it has borrowing history.',
+];

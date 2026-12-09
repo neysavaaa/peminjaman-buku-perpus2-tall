@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title' => 'Buku',
+    'add' => 'Tambah Buku',
+    'edit' => 'Edit Buku',
+    'search' => 'Cari judul, penulis, atau penerbit...',
+    'all_categories' => 'Semua kategori',
+    'select_category' => 'Pilih kategori...',
+    'book_title' => 'Judul',
+    'author' => 'Nama penulis',
+    'publisher' => 'Penerbit',
+    'category' => 'Kategori',
+    'year' => 'Tahun terbit',
+    'status' => 'Status',
+    'stock' => 'Stok',
+    'available' => 'Tersedia',
+    'unavailable' => 'Tidak tersedia',
+    'empty' => 'Tidak ada buku ditemukan.',
+    'save' => 'Simpan',
+    'delete' => 'Hapus',
+    'cancel' => 'Batal',
+    'delete_title' => 'Hapus buku?',
+    'delete_confirmation' => 'Tindakan ini tidak bisa dibatalkan.',
+    'saved' => 'Buku berhasil disimpan.',
+    'deleted' => 'Buku berhasil dihapus.',
+    'cannot_delete' => 'Buku tidak bisa dihapus karena memiliki riwayat peminjaman.',
+];

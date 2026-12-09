@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Pengguna',
+    'add' => 'Tambah Pengguna',
+    'edit' => 'Edit Pengguna',
+    'search' => 'Cari nama atau email...',
+    'name' => 'Nama',
+    'email' => 'Email',
+    'role' => 'Peran',
+    'created' => 'Dibuat',
+    'password' => 'Kata Sandi',
+    'admin' => 'Administrator',
+    'petugas' => 'Petugas',
+    'member' => 'Anggota',
+    'password_optional' => 'Kosongkan jika tidak ingin mengubah kata sandi',
+    'empty' => 'Tidak ada pengguna ditemukan.',
+    'save' => 'Simpan',
+    'delete' => 'Hapus',
+    'cancel' => 'Batal',
+    'delete_title' => 'Hapus pengguna?',
+    'delete_confirmation' => 'Tindakan ini tidak bisa dibatalkan.',
+    'cannot_delete_self' => 'Kamu tidak bisa menghapus akunmu sendiri.',
+    'saved' => 'Pengguna berhasil disimpan.',
+    'deleted' => 'Pengguna berhasil dihapus.',
+];

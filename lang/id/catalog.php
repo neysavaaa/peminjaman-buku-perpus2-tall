@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Katalog Buku',
+    'my_loans' => 'Peminjaman Saya',
+    'search' => 'Cari judul, penulis, atau penerbit...',
+    'all_categories' => 'Semua kategori',
+    'available' => 'Tersedia',
+    'unavailable' => 'Tidak tersedia',
+    'author' => 'Penulis',
+    'publisher' => 'Penerbit',
+    'year' => 'Tahun',
+    'stock' => 'Stok',
+    'borrow' => 'Pinjam',
+    'borrow_book' => 'Pinjam Buku',
+    'already_borrowed' => 'Sudah diajukan / dipinjam',
+    'empty' => 'Tidak ada buku ditemukan.',
+    'borrow_date' => 'Tanggal pinjam',
+    'due_date' => 'Batas pengembalian',
+    'submit' => 'Ajukan',
+    'fine_description' => 'Denda keterlambatan Rp :fine per hari. Pengajuan akan diverifikasi petugas terlebih dahulu.',
+    'book_unavailable' => 'Buku sedang tidak tersedia.',
+    'active_loan' => 'Kamu masih punya peminjaman aktif untuk buku ini.',
+    'request_success' => 'Pengajuan terkirim, menunggu verifikasi petugas.',
+];

@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Users',
+    'add' => 'Add User',
+    'edit' => 'Edit User',
+    'search' => 'Search name or email...',
+    'name' => 'Name',
+    'email' => 'Email',
+    'role' => 'Role',
+    'created' => 'Created At',
+    'password' => 'Password',
+    'admin' => 'Administrator',
+    'petugas' => 'Staff',
+    'member' => 'Member',
+    'password_optional' => 'Leave blank if you do not want to change the password',
+    'empty' => 'No users found.',
+    'save' => 'Save',
+    'delete' => 'Delete',
+    'cancel' => 'Cancel',
+    'delete_title' => 'Delete user?',
+    'delete_confirmation' => 'This action cannot be undone.',
+    'cannot_delete_self' => 'You cannot delete your own account.',
+    'saved' => 'User successfully saved.',
+    'deleted' => 'User successfully deleted.',
+];

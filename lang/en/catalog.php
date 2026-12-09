@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Book Catalog',
+    'my_loans' => 'My Loans',
+    'search' => 'Search title, author, or publisher...',
+    'all_categories' => 'All Categories',
+    'available' => 'Available',
+    'unavailable' => 'Unavailable',
+    'author' => 'Author',
+    'publisher' => 'Publisher',
+    'year' => 'Year',
+    'stock' => 'Stock',
+    'borrow' => 'Borrow',
+    'borrow_book' => 'Borrow Book',
+    'already_borrowed' => 'Already requested / borrowed',
+    'empty' => 'No books found.',
+    'borrow_date' => 'Borrow Date',
+    'due_date' => 'Return Deadline',
+    'submit' => 'Submit',
+    'fine_description' => 'Late return fine: Rp :fine per day. The request must be verified by staff first.',
+    'book_unavailable' => 'This book is currently unavailable.',
+    'active_loan' => 'You already have an active loan for this book.',
+    'request_success' => 'Request submitted, waiting for staff verification.',
+];
